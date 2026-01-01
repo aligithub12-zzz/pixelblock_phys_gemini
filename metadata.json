@@ -1,0 +1,5 @@
+{
+  "name": "PixelBlocks Physics",
+  "description": "A retro-style 16x16 block physics sandbox. Build worlds, simulate elements, and use AI to generate scenes.",
+  "requestFramePermissions": []
+}
